@@ -1,5 +1,6 @@
 # Code #1
-    *** Description *** <br></br>You can find the code [here]().
+    *** Description ***
+    You can find the code [here]().
 
 ***
 
