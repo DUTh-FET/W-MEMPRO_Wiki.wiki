@@ -1,6 +1,6 @@
 # Codes
 <br>
-## *Code* #1
+## *Code \#1
 
 ## Code #2
 
