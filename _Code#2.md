@@ -1,6 +1,6 @@
-# Code #1
+# Code #2
 *** Description ***
-You can find the code [here](https://github.com/DUTh-FET/W-MEMPRO_Wiki/tree/master/Codes/Code1).
+You can find the code [here](https://github.com/DUTh-FET/W-MEMPRO_Wiki/tree/master/Codes/Code2).
 
 ***
 
