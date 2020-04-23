@@ -1,9 +1,9 @@
 # Codes
 <br></br>
 * ## Code #1
-    This code is developed for this reason and implements that.... Find more details [here]()
+    This code is developed for this reason and implements that.... Find more details [here](https://github.com/DUTh-FET/W-MEMPRO_Wiki/wiki/_Code%231).
 * ## Code #2
-This code is developed for this reason and implements that.... Find more details [here]()
+    This code is developed for this reason and implements that.... Find more details [here](https://github.com/DUTh-FET/W-MEMPRO_Wiki/wiki/_Code%232).
 
 ***
 
