@@ -1,6 +1,6 @@
   * [Home](https://github.com/DUTh-FET/W-MEMPRO_Wiki/wiki)
   * [Codes](https://github.com/DUTh-FET/W-MEMPRO_Wiki/wiki/Codes)
-    * [Code #1](https://github.com/DUTh-FET/W-MEMPRO_Wiki/wiki/_Code-%231)
+    * [Code #1](https://github.com/DUTh-FET/W-MEMPRO_Wiki/wiki/_Code%231)
     * [Code #2](https://github.com/DUTh-FET/W-MEMPRO_Wiki/wiki/_Code%232)
   * [Designs](https://github.com/DUTh-FET/W-MEMPRO_Wiki/wiki/Designs)
     * [Design #1](https://github.com/DUTh-FET/W-MEMPRO_Wiki/wiki/_Design%231)
