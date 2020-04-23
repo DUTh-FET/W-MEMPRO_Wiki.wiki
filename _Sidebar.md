@@ -1,6 +1,6 @@
   * [Home](https://github.com/DUTh-FET/W-MEMPRO_Wiki/wiki)
-  * [Codes](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+  * [Codes](https://github.com/DUTh-FET/W-MEMPRO_Wiki/tree/master/Codes)
     * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
-  * [Designs](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
+  * [Designs](https://github.com/DUTh-FET/W-MEMPRO_Wiki/tree/master/Designs)
