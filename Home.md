@@ -1,1 +1,3 @@
-<img src="http://w-mempro.ee.duth.gr/images/images.png" height="150px" alt="W-MEMPRO" style="display:block;margin-left:auto;margin-right:auto;width:150%;">
+<p align="center">
+  <img src="http://w-mempro.ee.duth.gr/images/images.png" height="200px" alt="W-MEMPRO">
+</p>
