@@ -1,8 +1,9 @@
 # Codes
 <br></br>
 * ## Code #1
-
+This code is developed for this reason and implements that.... Find more details [here]()
 * ## Code #2
+This code is developed for this reason and implements that.... Find more details [here]()
 
 ***
 
