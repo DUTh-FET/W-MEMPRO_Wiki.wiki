@@ -1,3 +1,7 @@
+# Design #1
+*** Description ***
+You can find the design files [here](https://github.com/DUTh-FET/W-MEMPRO_Wiki/tree/master/Designs/Design1).
+
 ***
 
 <p><img src="http://w-mempro.ee.duth.gr/images/images.png" height="100px" alt="W-MEMPRO">
