@@ -7,7 +7,7 @@ Here you will find the descriptions of the Codes and the Designs that developed 
 * [Code #1](https://github.com/DUTh-FET/W-MEMPRO_Wiki/wiki/_Code%231)
 * [Code #2](https://github.com/DUTh-FET/W-MEMPRO_Wiki/wiki/_Code%232)
 
-### Designs
+### [Designs](https://github.com/DUTh-FET/W-MEMPRO_Wiki/wiki/Designs)
 * [Design #1](https://github.com/DUTh-FET/W-MEMPRO_Wiki/wiki/_Design%231)
 * [Design #2](https://github.com/DUTh-FET/W-MEMPRO_Wiki/wiki/_Design%232)
 * [Design #3](https://github.com/DUTh-FET/W-MEMPRO_Wiki/wiki/_Design%233)
